@@ -7,4 +7,4 @@ This profile is for my projects - smaller or bigger.
 [![My Skills](https://skillicons.dev/icons?i=html,css,js)](https://skillicons.dev)
 
 ## Currently learning:
-[![My Skills](https://skillicons.dev/icons?i=arduino,cpp,bash)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=arduino,cpp,c,bash)](https://skillicons.dev)
